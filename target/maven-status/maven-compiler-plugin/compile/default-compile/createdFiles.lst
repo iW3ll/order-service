@@ -1,0 +1,13 @@
+com\example\orderservice\controller\PedidoController.class
+com\example\orderservice\repository\PedidoRepository.class
+com\example\orderservice\OrderServiceApplication.class
+com\example\orderservice\model\Pedido.class
+com\example\orderservice\dto\ItemPedidoRequest.class
+com\example\orderservice\dto\PedidoRequest.class
+com\example\orderservice\model\StatusPedido.class
+com\example\orderservice\repository\ItemPedidoRepository.class
+com\example\orderservice\service\PedidoServiceImpl.class
+com\example\orderservice\dto\ItemPedidoResponse.class
+com\example\orderservice\dto\PedidoResponse.class
+com\example\orderservice\model\ItemPedido.class
+com\example\orderservice\service\PedidoService.class
